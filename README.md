@@ -1,4 +1,4 @@
-# Kivi - Phonetic Memory Layer
+# A Phonetic Memory Layer (kivi)
 
 Kivi turns speech into text across a person's computer. An ASR model hears the words; a language model cleans and structures them; then this system — the phonetic memory layer — corrects personal terms that standard models misspell.
 
